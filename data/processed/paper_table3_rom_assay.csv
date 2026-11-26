@@ -1,0 +1,5 @@
+sample,Fe_pct,SiO2_pct,Al2O3_pct,P_pct,MnO2_pct,LOI_pct,source_file,source_table,journal_page,pdf_page,provenance,note
+AGEO 1,47.8,27.3,0.19,0.02,0.1,2.99,download.pdf,Table 3 - Chemical composition of the ROM,50,6,PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+AGEO 2,34.8,48.1,0.04,0.013,0.02,2.0,download.pdf,Table 3 - Chemical composition of the ROM,50,6,PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+AGEO 3,38.5,41.1,0.24,0.045,0.02,3.49,download.pdf,Table 3 - Chemical composition of the ROM,50,6,PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+AGEO 4,40.5,39.9,0.12,0.03,0.1,0.81,download.pdf,Table 3 - Chemical composition of the ROM,50,6,PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."

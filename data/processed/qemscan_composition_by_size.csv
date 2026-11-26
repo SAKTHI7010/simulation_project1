@@ -1,0 +1,596 @@
+size_bin,upper_um,sample,component,value_pct_of_sample,row_label,provenance,source_sheet
+0-5um,5.0,Br-Dsulf,Total,12.63,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dis,Total,2.89,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Tail,Total,10.64,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-MDT,Total,30.22,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF1,Total,11.32,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis2,Total,19.68,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-MDT,Total,14.27,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF2,Total,22.93,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-PyC,Total,8.75,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM1,Total,23.51,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM2,Total,25.54,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,US-ROM,Total,15.43,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM2,Total,24.11,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM3,Total,11.01,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF3,Total,15.96,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF4,Total,24.88,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis1,Total,29.06,Total Mass,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dsulf,Coal,5.67,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dis,Coal,0.94,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Tail,Coal,4.93,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-MDT,Coal,14.1,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF1,Coal,6.93,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis2,Coal,15.39,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-MDT,Coal,9.15,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF2,Coal,14.04,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-PyC,Coal,6.13,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM1,Coal,21.42,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM2,Coal,22.71,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,US-ROM,Coal,14.47,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM2,Coal,21.92,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM3,Coal,9.26,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF3,Coal,13.44,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF4,Coal,18.25,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis1,Coal,23.98,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dsulf,Clays,3.44,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dis,Clays,1.07,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Tail,Clays,3.23,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-MDT,Clays,10.67,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF1,Clays,0.85,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis2,Clays,1.78,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-MDT,Clays,2.88,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF2,Clays,6.42,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-PyC,Clays,0.12,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM1,Clays,0.49,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM2,Clays,0.99,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,US-ROM,Clays,0.19,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM2,Clays,0.62,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM3,Clays,0.75,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF3,Clays,0.73,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF4,Clays,2.59,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis1,Clays,2.58,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dsulf,Pyrite,0.27,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dis,Pyrite,0.1,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Tail,Pyrite,0.46,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-MDT,Pyrite,0.36,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF1,Pyrite,0.04,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis2,Pyrite,0.68,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-MDT,Pyrite,0.11,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF2,Pyrite,0.32,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-PyC,Pyrite,0.73,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM1,Pyrite,0.12,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM2,Pyrite,0.16,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,US-ROM,Pyrite,0.3,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM2,Pyrite,0.36,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM3,Pyrite,0.06,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF3,Pyrite,0.12,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF4,Pyrite,0.22,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis1,Pyrite,0.69,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dsulf,Quartz,3.01,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dis,Quartz,0.74,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Tail,Quartz,1.85,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-MDT,Quartz,4.49,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF1,Quartz,2.75,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis2,Quartz,1.61,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-MDT,Quartz,1.89,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF2,Quartz,1.65,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-PyC,Quartz,0.53,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM1,Quartz,0.99,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM2,Quartz,1.13,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,US-ROM,Quartz,0.09,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM2,Quartz,0.11,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM3,Quartz,0.45,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF3,Quartz,0.47,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF4,Quartz,1.27,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis1,Quartz,1.13,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dsulf,Sulfates,0.03,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dis,Sulfates,0.0,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Tail,Sulfates,0.09,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-MDT,Sulfates,0.02,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF1,Sulfates,0.07,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis2,Sulfates,0.04,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-MDT,Sulfates,0.0,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF2,Sulfates,0.19,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-PyC,Sulfates,1.01,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM1,Sulfates,0.1,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM2,Sulfates,0.1,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,US-ROM,Sulfates,0.08,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM2,Sulfates,0.11,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM3,Sulfates,0.08,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF3,Sulfates,0.16,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF4,Sulfates,0.21,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis1,Sulfates,0.22,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dsulf,Classified,12.42,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Dis,Classified,2.85,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-Tail,Classified,10.56,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-MDT,Classified,29.64,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF1,Classified,10.64,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis2,Classified,19.5,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-MDT,Classified,14.03,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF2,Classified,22.62,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Br-PyC,Classified,8.520000000000001,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM1,Classified,23.12,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,Mz-ROM2,Classified,25.09,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,US-ROM,Classified,15.13,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM2,Classified,23.12,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-ROM3,Classified,10.6,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF3,Classified,14.92,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-UF4,Classified,22.54,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+0-5um,5.0,SA-Dis1,Classified,28.6,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dsulf,Total,30.53,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dis,Total,16.85,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Tail,Total,30.47,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-MDT,Total,34.74,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF1,Total,24.16,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis2,Total,28.15,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-MDT,Total,37.25,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF2,Total,36.9,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-PyC,Total,24.91,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM1,Total,36.88,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM2,Total,32.39,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,US-ROM,Total,36.44,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM2,Total,35.02,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM3,Total,18.11,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF3,Total,34.41,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF4,Total,39.47,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis1,Total,32.5,Total Mass,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dsulf,Coal,4.53,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dis,Coal,2.47,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Tail,Coal,7.68,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-MDT,Coal,8.31,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF1,Coal,10.94,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis2,Coal,13.24,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-MDT,Coal,13.73,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF2,Coal,17.46,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-PyC,Coal,11.3,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM1,Coal,27.4,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM2,Coal,23.9,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,US-ROM,Coal,33.67,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM2,Coal,31.41,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM3,Coal,13.2,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF3,Coal,23.78,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF4,Coal,27.36,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis1,Coal,19.49,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dsulf,Clays,17.8,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dis,Clays,10.03,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Tail,Clays,14.49,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-MDT,Clays,19.66,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF1,Clays,4.25,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis2,Clays,8.05,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-MDT,Clays,16.07,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF2,Clays,13.85,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-PyC,Clays,1.06,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM1,Clays,5.23,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM2,Clays,3.87,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,US-ROM,Clays,0.7,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM2,Clays,1.3,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM3,Clays,2.85,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF3,Clays,4.42,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF4,Clays,5.78,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis1,Clays,7.3,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dsulf,Pyrite,1.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dis,Pyrite,0.97,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Tail,Pyrite,2.32,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-MDT,Pyrite,0.39,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF1,Pyrite,0.08,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis2,Pyrite,2.52,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-MDT,Pyrite,0.69,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF2,Pyrite,0.68,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-PyC,Pyrite,5.22,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM1,Pyrite,0.36,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM2,Pyrite,0.68,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,US-ROM,Pyrite,1.19,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM2,Pyrite,0.55,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM3,Pyrite,0.07,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF3,Pyrite,0.38,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF4,Pyrite,0.51,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis1,Pyrite,1.21,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dsulf,Quartz,6.59,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dis,Quartz,3.13,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Tail,Quartz,5.15,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-MDT,Quartz,5.19,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF1,Quartz,6.02,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis2,Quartz,3.38,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-MDT,Quartz,6.23,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF2,Quartz,3.06,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-PyC,Quartz,2.19,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM1,Quartz,2.9,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM2,Quartz,2.72,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,US-ROM,Quartz,0.29,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM2,Quartz,0.71,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM3,Quartz,1.22,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF3,Quartz,1.44,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF4,Quartz,2.13,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis1,Quartz,2.82,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dsulf,Sulfates,0.22,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dis,Sulfates,0.04,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Tail,Sulfates,0.44,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-MDT,Sulfates,0.1,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF1,Sulfates,0.49,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis2,Sulfates,0.41,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-MDT,Sulfates,0.01,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF2,Sulfates,0.26,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-PyC,Sulfates,4.86,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM1,Sulfates,0.14,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM2,Sulfates,0.12,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,US-ROM,Sulfates,0.33,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM2,Sulfates,0.32,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM3,Sulfates,0.1,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF3,Sulfates,0.67,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF4,Sulfates,0.24,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis1,Sulfates,0.64,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dsulf,Classified,30.14,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Dis,Classified,16.64,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-Tail,Classified,30.08,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-MDT,Classified,33.65,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF1,Classified,21.78,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis2,Classified,27.6,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-MDT,Classified,36.73,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF2,Classified,35.31,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Br-PyC,Classified,24.63,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM1,Classified,36.02999999999999,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,Mz-ROM2,Classified,31.29,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,US-ROM,Classified,36.18,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM2,Classified,34.29,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-ROM3,Classified,17.44,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF3,Classified,30.69,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-UF4,Classified,36.02,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+5-10um,10.0,SA-Dis1,Classified,31.46,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dsulf,Total,25.72,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dis,Total,31.91,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Tail,Total,28.24,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-MDT,Total,17.99,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF1,Total,27.49,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis2,Total,23.64,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-MDT,Total,25.46,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF2,Total,24.27,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-PyC,Total,25.55,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM1,Total,16.74,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM2,Total,25.59,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,US-ROM,Total,27.91,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM2,Total,24.55,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM3,Total,23.64,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF3,Total,22.9,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF4,Total,21.76,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis1,Total,20.79,Total Mass,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dsulf,Coal,2.0,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dis,Coal,3.14,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Tail,Coal,4.66,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-MDT,Coal,2.25,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF1,Coal,10.79,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis2,Coal,7.45,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-MDT,Coal,5.91,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF2,Coal,10.7,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-PyC,Coal,7.27,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM1,Coal,11.24,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM2,Coal,15.67,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,US-ROM,Coal,25.8,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM2,Coal,21.53,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM3,Coal,14.27,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF3,Coal,14.53,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF4,Coal,14.02,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis1,Coal,10.07,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dsulf,Clays,16.31,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dis,Clays,20.28,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Tail,Clays,16.34,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-MDT,Clays,12.08,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF1,Clays,5.46,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis2,Clays,8.99,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-MDT,Clays,13.32,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF2,Clays,10.26,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-PyC,Clays,0.79,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM1,Clays,4.28,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM2,Clays,5.57,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,US-ROM,Clays,0.62,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM2,Clays,1.69,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM3,Clays,5.41,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF3,Clays,3.91,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF4,Clays,3.46,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis1,Clays,6.43,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dsulf,Pyrite,0.83,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dis,Pyrite,2.24,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Tail,Pyrite,2.46,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-MDT,Pyrite,0.24,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF1,Pyrite,0.13,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis2,Pyrite,2.65,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-MDT,Pyrite,0.76,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF2,Pyrite,0.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-PyC,Pyrite,8.48,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM1,Pyrite,0.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM2,Pyrite,0.43,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,US-ROM,Pyrite,0.79,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM2,Pyrite,0.21,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM3,Pyrite,0.27,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF3,Pyrite,1.01,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF4,Pyrite,0.39,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis1,Pyrite,2.15,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dsulf,Quartz,5.9,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dis,Quartz,5.6,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Tail,Quartz,3.6,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-MDT,Quartz,2.59,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF1,Quartz,7.2,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis2,Quartz,3.62,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-MDT,Quartz,4.05,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF2,Quartz,3.08,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-PyC,Quartz,1.8,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM1,Quartz,0.99,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM2,Quartz,2.86,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,US-ROM,Quartz,0.2,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM2,Quartz,0.44,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM3,Quartz,2.2,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF3,Quartz,1.05,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF4,Quartz,1.5,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis1,Quartz,1.46,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dsulf,Sulfates,0.2,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dis,Sulfates,0.11,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Tail,Sulfates,0.41,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-MDT,Sulfates,0.01,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF1,Sulfates,0.48,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis2,Sulfates,0.42,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-MDT,Sulfates,0.01,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF2,Sulfates,0.06,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-PyC,Sulfates,6.96,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM1,Sulfates,0.03,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM2,Sulfates,0.09,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,US-ROM,Sulfates,0.24,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM2,Sulfates,0.07,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM3,Sulfates,0.24,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF3,Sulfates,0.48,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF4,Sulfates,0.22,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis1,Sulfates,0.42,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dsulf,Classified,25.24,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Dis,Classified,31.37,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-Tail,Classified,27.47,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-MDT,Classified,17.17,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF1,Classified,24.06,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis2,Classified,23.13,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-MDT,Classified,24.05,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF2,Classified,24.1,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Br-PyC,Classified,25.3,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM1,Classified,16.54,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,Mz-ROM2,Classified,24.62,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,US-ROM,Classified,27.65,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM2,Classified,23.94,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-ROM3,Classified,22.39,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF3,Classified,20.98,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-UF4,Classified,19.59,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+10-15um,15.0,SA-Dis1,Classified,20.53,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dsulf,Total,21.31,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dis,Total,31.44,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Tail,Total,22.61,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-MDT,Total,12.49,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF1,Total,25.91,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis2,Total,17.84,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-MDT,Total,17.06,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF2,Total,11.53,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-PyC,Total,23.15,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM1,Total,14.45,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM2,Total,11.33,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,US-ROM,Total,17.64,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM2,Total,13.44,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM3,Total,29.66,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF3,Total,17.69,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF4,Total,11.71,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis1,Total,10.97,Total Mass,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dsulf,Coal,1.29,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dis,Coal,2.4,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Tail,Coal,3.68,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-MDT,Coal,1.1,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF1,Coal,9.22,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis2,Coal,4.94,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-MDT,Coal,5.05,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF2,Coal,6.19,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-PyC,Coal,5.02,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM1,Coal,7.84,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM2,Coal,7.17,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,US-ROM,Coal,16.35,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM2,Coal,10.82,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM3,Coal,17.06,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF3,Coal,10.75,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF4,Coal,6.76,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis1,Coal,5.5,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dsulf,Clays,12.23,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dis,Clays,19.8,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Tail,Clays,13.58,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-MDT,Clays,9.15,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF1,Clays,4.82,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis2,Clays,7.5,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-MDT,Clays,9.14,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF2,Clays,4.1,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-PyC,Clays,0.57,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM1,Clays,2.75,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM2,Clays,2.63,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,US-ROM,Clays,0.61,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM2,Clays,1.2,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM3,Clays,8.0,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF3,Clays,3.84,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF4,Clays,2.49,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis1,Clays,3.9,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dsulf,Pyrite,1.21,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dis,Pyrite,2.25,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Tail,Pyrite,1.73,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-MDT,Pyrite,0.05,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF1,Pyrite,0.52,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis2,Pyrite,2.15,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-MDT,Pyrite,0.12,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF2,Pyrite,0.01,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-PyC,Pyrite,8.36,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM1,Pyrite,0.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM2,Pyrite,0.16,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,US-ROM,Pyrite,0.18,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM2,Pyrite,0.23,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM3,Pyrite,0.34,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF3,Pyrite,0.01,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF4,Pyrite,0.24,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis1,Pyrite,0.7,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dsulf,Quartz,5.66,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dis,Quartz,5.97,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Tail,Quartz,3.17,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-MDT,Quartz,1.77,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF1,Quartz,7.15,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis2,Quartz,2.29,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-MDT,Quartz,2.56,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF2,Quartz,0.36,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-PyC,Quartz,1.92,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM1,Quartz,1.75,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM2,Quartz,1.26,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,US-ROM,Quartz,0.11,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM2,Quartz,0.61,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM3,Quartz,3.06,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF3,Quartz,1.02,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF4,Quartz,1.01,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis1,Quartz,0.6,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dsulf,Sulfates,0.08,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dis,Sulfates,0.18,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Tail,Sulfates,0.21,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-MDT,Sulfates,0.03,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF1,Sulfates,0.82,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis2,Sulfates,0.43,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-MDT,Sulfates,0.0,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF2,Sulfates,0.02,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-PyC,Sulfates,7.12,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM1,Sulfates,0.27,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM2,Sulfates,0.05,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,US-ROM,Sulfates,0.19,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM2,Sulfates,0.09,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM3,Sulfates,0.31,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF3,Sulfates,0.06,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF4,Sulfates,0.06,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis1,Sulfates,0.14,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dsulf,Classified,20.47,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Dis,Classified,30.6,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-Tail,Classified,22.37,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-MDT,Classified,12.1,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF1,Classified,22.53,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis2,Classified,17.31,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-MDT,Classified,16.87,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF2,Classified,10.68,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Br-PyC,Classified,22.99,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM1,Classified,12.61,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,Mz-ROM2,Classified,11.27,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,US-ROM,Classified,17.44,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM2,Classified,12.95,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-ROM3,Classified,28.77,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF3,Classified,15.68,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-UF4,Classified,10.56,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+15-20um,20.0,SA-Dis1,Classified,10.84,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dsulf,Total,9.81,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dis,Total,16.91,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Tail,Total,8.03,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-MDT,Total,4.56,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF1,Total,11.13,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis2,Total,10.69,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-MDT,Total,5.97,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF2,Total,4.38,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-PyC,Total,17.63,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM1,Total,8.41,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM2,Total,5.14,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,US-ROM,Total,2.59,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM2,Total,2.88,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM3,Total,17.59,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF3,Total,9.04,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF4,Total,2.18,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis1,Total,6.67,Total Mass,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dsulf,Coal,0.56,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dis,Coal,1.15,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Tail,Coal,1.45,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-MDT,Coal,0.19,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF1,Coal,3.26,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis2,Coal,2.52,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-MDT,Coal,0.88,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF2,Coal,2.48,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-PyC,Coal,3.05,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM1,Coal,5.95,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM2,Coal,4.31,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,US-ROM,Coal,1.99,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM2,Coal,2.72,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM3,Coal,8.81,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF3,Coal,5.8,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF4,Coal,0.93,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis1,Coal,2.38,Mass Coal,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dsulf,Clays,6.88,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dis,Clays,11.54,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Tail,Clays,3.84,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-MDT,Clays,4.17,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF1,Clays,2.87,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis2,Clays,4.5,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-MDT,Clays,3.05,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF2,Clays,1.63,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-PyC,Clays,0.54,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM1,Clays,1.29,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM2,Clays,0.07,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,US-ROM,Clays,0.14,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM2,Clays,0.03,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM3,Clays,5.85,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF3,Clays,1.43,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF4,Clays,0.72,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis1,Clays,3.83,Mass Clays,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dsulf,Pyrite,0.16,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dis,Pyrite,0.69,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Tail,Pyrite,1.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-MDT,Pyrite,0.01,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF1,Pyrite,0.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis2,Pyrite,1.74,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-MDT,Pyrite,0.09,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF2,Pyrite,0.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-PyC,Pyrite,6.99,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM1,Pyrite,0.2,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM2,Pyrite,0.4,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,US-ROM,Pyrite,0.15,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM2,Pyrite,0.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM3,Pyrite,0.03,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF3,Pyrite,0.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF4,Pyrite,0.01,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis1,Pyrite,0.0,Mass Pyrite,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dsulf,Quartz,1.66,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dis,Quartz,2.32,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Tail,Quartz,1.3,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-MDT,Quartz,0.13,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF1,Quartz,2.79,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis2,Quartz,1.18,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-MDT,Quartz,1.9,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF2,Quartz,0.19,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-PyC,Quartz,0.83,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM1,Quartz,0.86,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM2,Quartz,0.01,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,US-ROM,Quartz,0.05,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM2,Quartz,0.04,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM3,Quartz,1.69,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF3,Quartz,0.58,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF4,Quartz,0.43,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis1,Quartz,0.38,Mass Quartz,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dsulf,Sulfates,0.21,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dis,Sulfates,0.07,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Tail,Sulfates,0.12,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-MDT,Sulfates,0.01,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF1,Sulfates,0.45,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis2,Sulfates,0.31,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-MDT,Sulfates,0.0,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF2,Sulfates,0.01,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-PyC,Sulfates,6.16,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM1,Sulfates,0.07,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM2,Sulfates,0.23,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,US-ROM,Sulfates,0.07,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM2,Sulfates,0.02,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM3,Sulfates,0.17,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF3,Sulfates,0.03,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF4,Sulfates,0.01,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis1,Sulfates,0.01,Mass Sulfates,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dsulf,Classified,9.47,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Dis,Classified,15.77,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-Tail,Classified,7.71,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-MDT,Classified,4.51,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF1,Classified,9.37,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis2,Classified,10.25,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-MDT,Classified,5.92,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF2,Classified,4.31,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Br-PyC,Classified,17.57,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM1,Classified,8.370000000000001,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,Mz-ROM2,Classified,5.02,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,US-ROM,Classified,2.399999999999999,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM2,Classified,2.81,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-ROM3,Classified,16.55,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF3,Classified,7.84,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-UF4,Classified,2.1,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size
+20-25um,25.0,SA-Dis1,Classified,6.6,Mass % classified composition,QEMSCAN_REFERENCE,Composition by size

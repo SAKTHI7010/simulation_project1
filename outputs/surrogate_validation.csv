@@ -1,0 +1,5 @@
+target,target_key,holdout_R2,holdout_RMSE
+Mean Feed Fe (%),Fe_mean_pct,1.0,0.0056
+Feed Fe CV (%),Fe_CV_pct,0.9871,0.0716
+Feed SiO2 CV (%),SiO2_CV_pct,0.9852,0.1049
+Quartz Composite (%),quartz_composite_mean_pct,0.9999,0.0105

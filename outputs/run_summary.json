@@ -1,0 +1,21 @@
+{
+  "Fe_mean_pct": 41.442952962999165,
+  "Fe_CV_pct": 1.875612851460227,
+  "SiO2_mean_pct": 36.617818127245776,
+  "SiO2_CV_pct": 3.0705196184306094,
+  "moisture_mean_pct": 5.124890844362083,
+  "moisture_CV_pct": 3.496283408012372,
+  "feed_dry_total_t": 615000.0,
+  "feed_wet_total_t": 648222.8326997261,
+  "quartz_composite_mean_pct": 93.61100445770215,
+  "iron_oxides_composite_mean_pct": 91.18580261650109,
+  "P80_mean_mm": 27.791351870091656,
+  "shortfall_total_t": 0.0,
+  "min_inventory_t": 33000.0,
+  "largest_driver_Fe_CV": "Blend ratio (Domain A fraction)",
+  "confidence_level": "OK",
+  "confidence_headline": "Inputs within the characterised range",
+  "confidence_reasons": [],
+  "warnings": [],
+  "label": "MODEL_OUTPUT - prototype, not plant-validated"
+}

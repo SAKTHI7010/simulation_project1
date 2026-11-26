@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "stockpile_mode": "well_mixed",
+  "initial_inventory_A_t": 32000.0,
+  "initial_inventory_B_t": 28000.0,
+  "ref_liberation_size_mm": 0.1,
+  "sensitivity_delta_pct": 20.0,
+  "confidence_tolerance_pct": 10.0,
+  "moisture_range_min_pct": 2.0,
+  "moisture_range_max_pct": 10.0,
+  "_label": "ILLUSTRATIVE / SYNTHETIC example scenario - not site data"
+}

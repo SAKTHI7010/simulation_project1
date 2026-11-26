@@ -1,0 +1,31 @@
+parameter,unit,Domain A,Domain B,provenance,description
+Fe_pct,% dry,45.7,35.8,SYNTHETIC_ASSUMPTION,Mean head assay Fe
+SiO2_pct,% dry,30.5,45.0,SYNTHETIC_ASSUMPTION,Mean head assay SiO2
+Al2O3_pct,% dry,0.2,0.12,SYNTHETIC_ASSUMPTION,Mean head assay Al2O3
+P_pct,% dry,0.035,0.022,SYNTHETIC_ASSUMPTION,Mean head assay P
+MnO2_pct,% dry,0.06,0.04,SYNTHETIC_ASSUMPTION,Mean head assay MnO2
+LOI_pct,% dry,2.2,1.4,SYNTHETIC_ASSUMPTION,Mean loss on ignition
+Fe_sd_pct,% abs,1.2,1.5,SYNTHETIC_ASSUMPTION,Day-to-day SD of ROM Fe delivered from the domain
+SiO2_sd_pct,% abs,1.6,1.9,SYNTHETIC_ASSUMPTION,Day-to-day SD of ROM SiO2 delivered from the domain
+Fe_SiO2_corr,-,-0.9,-0.9,SYNTHETIC_ASSUMPTION,Correlation between daily Fe and SiO2 deviations
+hematite_pct,% mass,55.0,42.0,SYNTHETIC_ASSUMPTION,Hematite (modal mass %)
+magnetite_pct,% mass,3.0,2.0,SYNTHETIC_ASSUMPTION,Magnetite (modal mass %)
+goethite_pct,% mass,8.0,8.0,SYNTHETIC_ASSUMPTION,Goethite (modal mass %)
+quartz_pct,% mass,30.5,45.0,SYNTHETIC_ASSUMPTION,Quartz (modal mass %)
+other_gangue_pct,% mass,3.5,3.0,SYNTHETIC_ASSUMPTION,"Other gangue (clays, gibbsite...)"
+moisture_pct,% wet basis,6.0,4.0,SYNTHETIC_ASSUMPTION,Mean moisture of ROM (wet basis)
+moisture_sd_pct,% abs,0.6,0.5,SYNTHETIC_ASSUMPTION,Day-to-day SD of ROM moisture
+rom_feed_d63_mm,mm,40.0,40.0,SYNTHETIC_ASSUMPTION,Coarse ROM feed PSD size modulus before crushing/breakage
+rom_feed_n,-,0.9,0.9,SYNTHETIC_ASSUMPTION,Coarse ROM feed PSD uniformity exponent before breakage
+breakage_S1,1/min,0.14,0.045,SYNTHETIC_ASSUMPTION,Selection function S(1 mm): Domain A (hematite-rich) breaks faster than B
+breakage_alpha,-,0.65,0.65,SYNTHETIC_ASSUMPTION,Selection function size exponent alpha: S_i = S1 * (d_i / 1 mm)^alpha
+breakage_phi,-,0.55,0.4,SYNTHETIC_ASSUMPTION,Breakage function B_ij fine-progeny fraction phi (0-1)
+breakage_gamma,-,0.7,0.85,SYNTHETIC_ASSUMPTION,Breakage function B_ij fine-progeny slope gamma
+breakage_beta,-,2.5,3.0,SYNTHETIC_ASSUMPTION,Breakage function B_ij coarse-progeny slope beta
+breakage_tau_min,min,1.0,1.0,SYNTHETIC_ASSUMPTION,Effective breakage residence time tau
+qtz_lib_d50_mm,mm,0.43,0.27,SYNTHETIC_ASSUMPTION,Size at which 50 % of quartz is fully liberated
+qtz_lib_k,-,1.5,1.4,SYNTHETIC_ASSUMPTION,Steepness of quartz liberation-vs-size curve
+feox_lib_d50_mm,mm,0.6,0.2,SYNTHETIC_ASSUMPTION,Size at which 50 % of iron oxides are fully liberated
+feox_lib_k,-,1.5,1.3,SYNTHETIC_ASSUMPTION,Steepness of iron-oxide liberation-vs-size curve
+lib_r1,-,4.0,4.0,SYNTHETIC_ASSUMPTION,Size multiplier: liberated+moderately-liberated boundary (x d50)
+lib_r2,-,25.0,25.0,SYNTHETIC_ASSUMPTION,Size multiplier: not-fully-encapsulated boundary (x d50)

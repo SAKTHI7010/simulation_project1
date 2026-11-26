@@ -1,0 +1,67 @@
+field,source_file,source_location,provenance,note
+paper_table3_rom_assay.Fe_pct,download.pdf,"Table 3 - Chemical composition of the ROM (journal p.50, PDF p.6)",PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+paper_table3_rom_assay.SiO2_pct,download.pdf,"Table 3 - Chemical composition of the ROM (journal p.50, PDF p.6)",PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+paper_table3_rom_assay.Al2O3_pct,download.pdf,"Table 3 - Chemical composition of the ROM (journal p.50, PDF p.6)",PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+paper_table3_rom_assay.P_pct,download.pdf,"Table 3 - Chemical composition of the ROM (journal p.50, PDF p.6)",PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+paper_table3_rom_assay.MnO2_pct,download.pdf,"Table 3 - Chemical composition of the ROM (journal p.50, PDF p.6)",PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+paper_table3_rom_assay.LOI_pct,download.pdf,"Table 3 - Chemical composition of the ROM (journal p.50, PDF p.6)",PUBLISHED_MEASURED,"ROM head assay, % dry. LoI is reported as PPC in the paper text."
+paper_table4_optical_mineralogy.specular_hematite_pct,download.pdf,"Table 4 - Mineral composition by optical microscopy (journal p.50, PDF p.6)",PUBLISHED_MEASURED,Modal % of iron-bearing minerals only (quartz/gangue excluded); ROM desliming sample.
+paper_table4_optical_mineralogy.porous_hematite_pct,download.pdf,"Table 4 - Mineral composition by optical microscopy (journal p.50, PDF p.6)",PUBLISHED_MEASURED,Modal % of iron-bearing minerals only (quartz/gangue excluded); ROM desliming sample.
+paper_table4_optical_mineralogy.goethite_pct,download.pdf,"Table 4 - Mineral composition by optical microscopy (journal p.50, PDF p.6)",PUBLISHED_MEASURED,Modal % of iron-bearing minerals only (quartz/gangue excluded); ROM desliming sample.
+paper_table4_optical_mineralogy.magnetite_pct,download.pdf,"Table 4 - Mineral composition by optical microscopy (journal p.50, PDF p.6)",PUBLISHED_MEASURED,Modal % of iron-bearing minerals only (quartz/gangue excluded); ROM desliming sample.
+paper_table5_mla_mineralogy.hematites_plus_magnetite_pct,download.pdf,"Table 5 - Mineral composition by MLA (journal p.51, PDF p.7)",PUBLISHED_MEASURED,MLA modal % of iron-bearing minerals; kept separate from Table 4 (different technique).
+paper_table5_mla_mineralogy.goethite_pct,download.pdf,"Table 5 - Mineral composition by MLA (journal p.51, PDF p.7)",PUBLISHED_MEASURED,MLA modal % of iron-bearing minerals; kept separate from Table 4 (different technique).
+paper_table6_quartz_liberation.quartz_liberation_OM_pct,download.pdf,"Table 6 - Degree of quartz liberation (OM and MLA) (journal p.52, PDF p.8)",PUBLISHED_MEASURED,Overall degree of quartz liberation of ROM desliming samples (after grinding).
+paper_table6_quartz_liberation.quartz_liberation_MLA_pct,download.pdf,"Table 6 - Degree of quartz liberation (OM and MLA) (journal p.52, PDF p.8)",PUBLISHED_MEASURED,Overall degree of quartz liberation of ROM desliming samples (after grinding).
+paper_table6_quartz_liberation.relative_error_pct,download.pdf,"Table 6 - Degree of quartz liberation (OM and MLA) (journal p.52, PDF p.8)",PUBLISHED_MEASURED,Overall degree of quartz liberation of ROM desliming samples (after grinding).
+paper_sieve_9p4mm.mass_retained_9p4mm_pct,download.pdf,"Section 3.1 size analysis - mass retained on 9.4 mm screen (journal p.49, PDF p.5)",PUBLISHED_MEASURED,Single sieve indicator only - NOT a complete particle-size distribution.
+qemscan_psd,Project1_QEMSCAN_Five_Sheets.xlsx,ECD-based PSD,QEMSCAN_REFERENCE,"Coal-based workbook - structure/workflow reference only, never used as iron-ore values"
+qemscan_composition_by_size,Project1_QEMSCAN_Five_Sheets.xlsx,Composition by size,QEMSCAN_REFERENCE,"Coal-based workbook - structure/workflow reference only, never used as iron-ore values"
+qemscan_liberation,Project1_QEMSCAN_Five_Sheets.xlsx,Liberation,QEMSCAN_REFERENCE,"Coal-based workbook - structure/workflow reference only, never used as iron-ore values"
+qemscan_liberation_association,Project1_QEMSCAN_Five_Sheets.xlsx,Liberation & association,QEMSCAN_REFERENCE,"Coal-based workbook - structure/workflow reference only, never used as iron-ore values"
+domain.Fe_pct,data/synthetic/domains.csv,Mean head assay Fe,SYNTHETIC_ASSUMPTION,"A = 45.7, B = 35.8 [% dry]"
+domain.SiO2_pct,data/synthetic/domains.csv,Mean head assay SiO2,SYNTHETIC_ASSUMPTION,"A = 30.5, B = 45.0 [% dry]"
+domain.Al2O3_pct,data/synthetic/domains.csv,Mean head assay Al2O3,SYNTHETIC_ASSUMPTION,"A = 0.2, B = 0.12 [% dry]"
+domain.P_pct,data/synthetic/domains.csv,Mean head assay P,SYNTHETIC_ASSUMPTION,"A = 0.035, B = 0.022 [% dry]"
+domain.MnO2_pct,data/synthetic/domains.csv,Mean head assay MnO2,SYNTHETIC_ASSUMPTION,"A = 0.06, B = 0.04 [% dry]"
+domain.LOI_pct,data/synthetic/domains.csv,Mean loss on ignition,SYNTHETIC_ASSUMPTION,"A = 2.2, B = 1.4 [% dry]"
+domain.Fe_sd_pct,data/synthetic/domains.csv,Day-to-day SD of ROM Fe delivered from the domain,SYNTHETIC_ASSUMPTION,"A = 1.2, B = 1.5 [% abs]"
+domain.SiO2_sd_pct,data/synthetic/domains.csv,Day-to-day SD of ROM SiO2 delivered from the domain,SYNTHETIC_ASSUMPTION,"A = 1.6, B = 1.9 [% abs]"
+domain.Fe_SiO2_corr,data/synthetic/domains.csv,Correlation between daily Fe and SiO2 deviations,SYNTHETIC_ASSUMPTION,"A = -0.9, B = -0.9 [-]"
+domain.hematite_pct,data/synthetic/domains.csv,Hematite (modal mass %),SYNTHETIC_ASSUMPTION,"A = 55.0, B = 42.0 [% mass]"
+domain.magnetite_pct,data/synthetic/domains.csv,Magnetite (modal mass %),SYNTHETIC_ASSUMPTION,"A = 3.0, B = 2.0 [% mass]"
+domain.goethite_pct,data/synthetic/domains.csv,Goethite (modal mass %),SYNTHETIC_ASSUMPTION,"A = 8.0, B = 8.0 [% mass]"
+domain.quartz_pct,data/synthetic/domains.csv,Quartz (modal mass %),SYNTHETIC_ASSUMPTION,"A = 30.5, B = 45.0 [% mass]"
+domain.other_gangue_pct,data/synthetic/domains.csv,"Other gangue (clays, gibbsite...)",SYNTHETIC_ASSUMPTION,"A = 3.5, B = 3.0 [% mass]"
+domain.moisture_pct,data/synthetic/domains.csv,Mean moisture of ROM (wet basis),SYNTHETIC_ASSUMPTION,"A = 6.0, B = 4.0 [% wet basis]"
+domain.moisture_sd_pct,data/synthetic/domains.csv,Day-to-day SD of ROM moisture,SYNTHETIC_ASSUMPTION,"A = 0.6, B = 0.5 [% abs]"
+domain.rom_feed_d63_mm,data/synthetic/domains.csv,Coarse ROM feed PSD size modulus before crushing/breakage,SYNTHETIC_ASSUMPTION,"A = 40.0, B = 40.0 [mm]"
+domain.rom_feed_n,data/synthetic/domains.csv,Coarse ROM feed PSD uniformity exponent before breakage,SYNTHETIC_ASSUMPTION,"A = 0.9, B = 0.9 [-]"
+domain.breakage_S1,data/synthetic/domains.csv,Selection function S(1 mm): Domain A (hematite-rich) breaks faster than B,SYNTHETIC_ASSUMPTION,"A = 0.14, B = 0.045 [1/min]"
+domain.breakage_alpha,data/synthetic/domains.csv,Selection function size exponent alpha: S_i = S1 * (d_i / 1 mm)^alpha,SYNTHETIC_ASSUMPTION,"A = 0.65, B = 0.65 [-]"
+domain.breakage_phi,data/synthetic/domains.csv,Breakage function B_ij fine-progeny fraction phi (0-1),SYNTHETIC_ASSUMPTION,"A = 0.55, B = 0.4 [-]"
+domain.breakage_gamma,data/synthetic/domains.csv,Breakage function B_ij fine-progeny slope gamma,SYNTHETIC_ASSUMPTION,"A = 0.7, B = 0.85 [-]"
+domain.breakage_beta,data/synthetic/domains.csv,Breakage function B_ij coarse-progeny slope beta,SYNTHETIC_ASSUMPTION,"A = 2.5, B = 3.0 [-]"
+domain.breakage_tau_min,data/synthetic/domains.csv,Effective breakage residence time tau,SYNTHETIC_ASSUMPTION,"A = 1.0, B = 1.0 [min]"
+domain.qtz_lib_d50_mm,data/synthetic/domains.csv,Size at which 50 % of quartz is fully liberated,SYNTHETIC_ASSUMPTION,"A = 0.43, B = 0.27 [mm]"
+domain.qtz_lib_k,data/synthetic/domains.csv,Steepness of quartz liberation-vs-size curve,SYNTHETIC_ASSUMPTION,"A = 1.5, B = 1.4 [-]"
+domain.feox_lib_d50_mm,data/synthetic/domains.csv,Size at which 50 % of iron oxides are fully liberated,SYNTHETIC_ASSUMPTION,"A = 0.6, B = 0.2 [mm]"
+domain.feox_lib_k,data/synthetic/domains.csv,Steepness of iron-oxide liberation-vs-size curve,SYNTHETIC_ASSUMPTION,"A = 1.5, B = 1.3 [-]"
+domain.lib_r1,data/synthetic/domains.csv,Size multiplier: liberated+moderately-liberated boundary (x d50),SYNTHETIC_ASSUMPTION,"A = 4.0, B = 4.0 [-]"
+domain.lib_r2,data/synthetic/domains.csv,Size multiplier: not-fully-encapsulated boundary (x d50),SYNTHETIC_ASSUMPTION,"A = 25.0, B = 25.0 [-]"
+schedule.day,data/synthetic/schedule_30day.csv,-,SYNTHETIC_ASSUMPTION,ILLUSTRATIVE / SYNTHETIC 30-day schedule
+schedule.blend_frac_A,data/synthetic/schedule_30day.csv,fraction of ROM from Domain A (0-1),SYNTHETIC_ASSUMPTION,ILLUSTRATIVE / SYNTHETIC 30-day schedule
+schedule.rom_rate_dry_tpd,data/synthetic/schedule_30day.csv,dry t/d delivered by the mine to the stockpile,SYNTHETIC_ASSUMPTION,ILLUSTRATIVE / SYNTHETIC 30-day schedule
+schedule.drawdown_tpd,data/synthetic/schedule_30day.csv,"dry t/d reclaimed in excess of ROM (+ draws stockpile down, - builds it)",SYNTHETIC_ASSUMPTION,ILLUSTRATIVE / SYNTHETIC 30-day schedule
+settings.stockpile_mode,data/synthetic/scenario_settings.json,stockpile_mode,SYNTHETIC_ASSUMPTION,
+settings.initial_inventory_A_t,data/synthetic/scenario_settings.json,initial_inventory_A_t,SYNTHETIC_ASSUMPTION,
+settings.initial_inventory_B_t,data/synthetic/scenario_settings.json,initial_inventory_B_t,SYNTHETIC_ASSUMPTION,
+settings.moisture_range_min_pct,data/synthetic/scenario_settings.json,moisture_range_min_pct,SYNTHETIC_ASSUMPTION,
+settings.moisture_range_max_pct,data/synthetic/scenario_settings.json,moisture_range_max_pct,SYNTHETIC_ASSUMPTION,
+settings.ref_liberation_size_mm,data/synthetic/scenario_settings.json,ref_liberation_size_mm,SYNTHETIC_ASSUMPTION,
+outputs.simulation_daily.csv,outputs/simulation_daily.csv,Simulator output,MODEL_OUTPUT,Prototype - not plant-validated
+outputs.inventory.csv,outputs/inventory.csv,Simulator output,MODEL_OUTPUT,Prototype - not plant-validated
+outputs.sensitivity_runs.csv,outputs/sensitivity_runs.csv,Simulator output,MODEL_OUTPUT,Prototype - not plant-validated
+outputs.sensitivity_ranking.csv,outputs/sensitivity_ranking.csv,Simulator output,MODEL_OUTPUT,Prototype - not plant-validated
+outputs.confidence_checks.csv,outputs/confidence_checks.csv,Simulator output,MODEL_OUTPUT,Prototype - not plant-validated
+outputs.surrogate_validation.csv,outputs/surrogate_validation.csv,Simulator output,MODEL_OUTPUT,Prototype - not plant-validated
